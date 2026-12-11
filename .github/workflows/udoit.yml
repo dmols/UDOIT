@@ -68,6 +68,8 @@ jobs:
         run: printf 'NODE_ENV=%s\n' "${NODE_ENV-<unset>}"
 
       - name: Yarn build
+        env:
+          NODE_ENV: production
         run: yarn build
 
       - name: Verify frontend bundle
