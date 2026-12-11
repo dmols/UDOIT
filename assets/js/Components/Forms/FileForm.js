@@ -1,4 +1,4 @@
-import React, { useState, useEffect, act } from 'react'
+import React, { useState, useEffect } from 'react'
 import UploadIcon from '../Icons/UploadIcon'
 import './FileForm.css'
 import FileInformation from '../Widgets/FileInformation'
