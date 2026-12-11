@@ -70,6 +70,13 @@ jobs:
       - name: Yarn build
         run: yarn build
 
+      - name: Verify frontend bundle
+        run: |
+          test test -f public/build/app.js
+          echo "jsxDEV occurrences:"
+          grep -o 'jsxDEV' public/build/app.js | wc -l
+          echo "bundle hash:"
+          sha256sum public/build/app.js
       # - name: Yarn test
       #   run: yarn test
 
