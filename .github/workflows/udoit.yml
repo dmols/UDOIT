@@ -72,7 +72,7 @@ jobs:
 
       - name: Verify frontend bundle
         run: |
-          test test -f public/build/app.js
+          test -f public/build/app.js
           echo "jsxDEV occurrences:"
           grep -o 'jsxDEV' public/build/app.js | wc -l
           echo "bundle hash:"
